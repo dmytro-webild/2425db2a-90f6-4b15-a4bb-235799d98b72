@@ -119,7 +119,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "t1",          name: "Michael R.",          imageSrc: "http://img.b2bpic.net/free-photo/male-hairdresser-combing-hair-elderly-client-barbershop_23-2148181912.jpg",          imageAlt: "Customer review"},
+          id: "t1",          name: "Michael R.",          imageSrc: "http://img.b2bpic.net/free-photo/male-hairdresser-combing-hair-elderly-client-barbershop_23-2148181912.jpg?_wi=1",          imageAlt: "Customer review"},
         {
           id: "t2",          name: "David K.",          imageSrc: "http://img.b2bpic.net/free-photo/happy-men-bachelor-party_23-2149275459.jpg",          imageAlt: "Customer review"},
         {
@@ -127,7 +127,7 @@ export default function LandingPage() {
         {
           id: "t4",          name: "Robert L.",          imageSrc: "http://img.b2bpic.net/free-photo/focused-customer-shop-assistant-meeting-fashion-store-sitting-together-using-tablet-discussing-clothes-purchases-consumerism-shopping-concept_74855-11713.jpg",          imageAlt: "Customer review"},
         {
-          id: "t5",          name: "Chris P.",          imageSrc: "http://img.b2bpic.net/free-photo/male-hairdresser-combing-hair-elderly-client-barbershop_23-2148181912.jpg",          imageAlt: "Customer review"},
+          id: "t5",          name: "Chris P.",          imageSrc: "http://img.b2bpic.net/free-photo/male-hairdresser-combing-hair-elderly-client-barbershop_23-2148181912.jpg?_wi=2",          imageAlt: "Customer review"},
       ]}
       cardTitle="What Our Clients Say"
       cardAnimation="slide-up"
