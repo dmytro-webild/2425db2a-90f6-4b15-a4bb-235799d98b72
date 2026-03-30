@@ -74,17 +74,17 @@ export default function LandingPage() {
       carouselItems={[
         {
           id: "1",
-          imageSrc: "http://img.b2bpic.net/free-photo/mother-wearing-face-mask-woman-sitting-bench-mom-with-baby-pram-pandemic-taking-walk-outdoors_1157-41685.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/mother-wearing-face-mask-woman-sitting-bench-mom-with-baby-pram-pandemic-taking-walk-outdoors_1157-41685.jpg?_wi=1",
           imageAlt: "Barber shop interior",
         },
         {
           id: "2",
-          imageSrc: "http://img.b2bpic.net/free-photo/from-scissors-rake_23-2147778741.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/from-scissors-rake_23-2147778741.jpg?_wi=1",
           imageAlt: "Professional haircut",
         },
         {
           id: "3",
-          imageSrc: "http://img.b2bpic.net/free-photo/master-applying-shaving-foam-client-face_1153-9444.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/master-applying-shaving-foam-client-face_1153-9444.jpg?_wi=1",
           imageAlt: "Beard trim detail",
         },
         {
@@ -117,7 +117,7 @@ export default function LandingPage() {
           description: "Classic and modern cuts tailored to your unique face shape.",
           bentoComponent: "reveal-icon",
           icon: Scissors,
-          imageSrc: "http://img.b2bpic.net/free-photo/mother-wearing-face-mask-woman-sitting-bench-mom-with-baby-pram-pandemic-taking-walk-outdoors_1157-41685.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/mother-wearing-face-mask-woman-sitting-bench-mom-with-baby-pram-pandemic-taking-walk-outdoors_1157-41685.jpg?_wi=2",
           imageAlt: "barber shop interior modern",
         },
         {
@@ -125,7 +125,7 @@ export default function LandingPage() {
           description: "Professional beard shaping and clean-up with hot towel finish.",
           bentoComponent: "reveal-icon",
           icon: Scissors,
-          imageSrc: "http://img.b2bpic.net/free-photo/from-scissors-rake_23-2147778741.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/from-scissors-rake_23-2147778741.jpg?_wi=2",
           imageAlt: "close up professional haircut",
         },
         {
@@ -133,7 +133,7 @@ export default function LandingPage() {
           description: "Sharp, clean fades and expert styling techniques.",
           bentoComponent: "reveal-icon",
           icon: User,
-          imageSrc: "http://img.b2bpic.net/free-photo/master-applying-shaving-foam-client-face_1153-9444.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/master-applying-shaving-foam-client-face_1153-9444.jpg?_wi=2",
           imageAlt: "beard trim close up",
         },
       ]}
@@ -175,7 +175,7 @@ export default function LandingPage() {
         {
           id: "t1",
           name: "Michael R.",
-          imageSrc: "http://img.b2bpic.net/free-photo/male-hairdresser-combing-hair-elderly-client-barbershop_23-2148181912.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-hairdresser-combing-hair-elderly-client-barbershop_23-2148181912.jpg?_wi=1",
           imageAlt: "Customer review",
         },
         {
@@ -199,7 +199,7 @@ export default function LandingPage() {
         {
           id: "t5",
           name: "Chris P.",
-          imageSrc: "http://img.b2bpic.net/free-photo/male-hairdresser-combing-hair-elderly-client-barbershop_23-2148181912.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-hairdresser-combing-hair-elderly-client-barbershop_23-2148181912.jpg?_wi=2",
           imageAlt: "Customer review",
         },
       ]}
