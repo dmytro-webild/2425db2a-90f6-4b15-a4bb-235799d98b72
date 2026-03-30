@@ -9,7 +9,7 @@ import HeroBillboardRotatedCarousel from '@/components/sections/hero/HeroBillboa
 import MetricSplitMediaAbout from '@/components/sections/about/MetricSplitMediaAbout';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import TestimonialCardTwelve from '@/components/sections/testimonial/TestimonialCardTwelve';
-import { Facebook, Instagram, Scissors, User } from "lucide-react";
+import { Facebook, Instagram, Scissors, User, Phone } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -52,7 +52,10 @@ export default function LandingPage() {
       description="Professional barber services for the modern man. Experience the perfect blend of tradition and trend at USA Barber Shop."
       buttons={[
         { 
-          text: "Call Now +1 818-619-4820"
+          text: "Call Now",          href: "tel:+18186194820"
+        },
+        { 
+          text: "Book Appointment",          href: "#contact"
         }
       ]}
       carouselItems={[
@@ -70,9 +73,6 @@ export default function LandingPage() {
           id: "6",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Be8pdFVvjx70bxtpBLbIPU5UR1/uploaded-1774840074319-01bmzuhv.jpg",          imageAlt: "Shop exterior"},
       ]}
     />
-    <div className="flex justify-center mt-6">
-      <p className="text-3xl font-bold text-center">+1 818-619-4820</p>
-    </div>
   </div>
 
   <div id="services" data-section="services">
@@ -145,7 +145,11 @@ export default function LandingPage() {
       text="Visit us at 20048 Saticoy St, Winnetka, CA 91306. Open daily from 8:00 AM. Walk-ins welcome!"
       buttons={[
         {
-          text: "Call +1 818-619-4820"},
+          text: "Call Now",          href: "tel:+18186194820"
+        },
+        {
+          text: "Book Appointment",          href: "#contact"
+        }
       ]}
     />
   </div>
@@ -158,7 +162,11 @@ export default function LandingPage() {
       text="Ready for your next cut?"
       buttons={[
         {
-          text: "Call Now"},
+          text: "Call Now",          href: "tel:+18186194820"
+        },
+        {
+          text: "Book Appointment",          href: "#contact"
+        }
       ]}
     />
   </div>
@@ -177,6 +185,14 @@ export default function LandingPage() {
       ]}
     />
   </div>
+      
+      {/* Sticky Mobile Call Button */}
+      <div className="fixed bottom-6 right-6 z-50 md:hidden">
+        <a href="tel:+18186194820" className="flex items-center justify-center w-14 h-14 bg-primary-cta text-white rounded-full shadow-lg">
+            <Phone className="w-6 h-6" />
+        </a>
+      </div>
+
       </ReactLenis>
     </ThemeProvider>
   );
