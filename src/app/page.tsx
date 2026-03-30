@@ -59,7 +59,7 @@ export default function LandingPage() {
       ]}
       carouselItems={[
         {
-          id: "1",          imageSrc: "http://img.b2bpic.net/free-photo/mother-wearing-face-mask-woman-sitting-bench-mom-with-baby-pram-pandemic-taking-walk-outdoors_1157-41685.jpg",          imageAlt: "Barber shop interior"},
+          id: "1",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Be8pdFVvjx70bxtpBLbIPU5UR1/uploaded-1774839913745-glorb71g.jpg",          imageAlt: "Barber shop interior"},
         {
           id: "2",          imageSrc: "http://img.b2bpic.net/free-photo/from-scissors-rake_23-2147778741.jpg",          imageAlt: "Professional haircut"},
         {
