@@ -72,10 +72,8 @@ export default function LandingPage() {
           id: "6",          imageSrc: "http://img.b2bpic.net/free-photo/lovely-girl-with-curly-hair-waving-walking-down-street-looking-around-with-smile_197531-4649.jpg",          imageAlt: "Shop exterior"},
       ]}
     />
-    <div className="flex justify-center mt-4">
-      <a href="tel:+18186194820" className="text-2xl font-bold underline cursor-pointer">
-        +1 818-619-4820
-      </a>
+    <div className="flex justify-center mt-6">
+      <p className="text-3xl font-bold text-center">+1 818-619-4820</p>
     </div>
   </div>
 
