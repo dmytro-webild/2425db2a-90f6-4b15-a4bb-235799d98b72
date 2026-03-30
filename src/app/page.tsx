@@ -65,11 +65,11 @@ export default function LandingPage() {
         {
           id: "3",          imageSrc: "http://img.b2bpic.net/free-photo/master-applying-shaving-foam-client-face_1153-9444.jpg",          imageAlt: "Beard trim detail"},
         {
-          id: "4",          imageSrc: "http://img.b2bpic.net/free-photo/barber-styling-clients-hair_107420-94791.jpg",          imageAlt: "Modern styling"},
+          id: "4",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Be8pdFVvjx70bxtpBLbIPU5UR1/uploaded-1774840088181-vfy8895d.jpg",          imageAlt: "Modern styling"},
         {
-          id: "5",          imageSrc: "http://img.b2bpic.net/free-photo/barber-shaves-bearded-man-vintage-atmosphere_1153-7901.jpg",          imageAlt: "Friendly service"},
+          id: "5",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Be8pdFVvjx70bxtpBLbIPU5UR1/uploaded-1774839932000-jc1ylcio.png",          imageAlt: "Friendly service"},
         {
-          id: "6",          imageSrc: "http://img.b2bpic.net/free-photo/lovely-girl-with-curly-hair-waving-walking-down-street-looking-around-with-smile_197531-4649.jpg",          imageAlt: "Shop exterior"},
+          id: "6",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Be8pdFVvjx70bxtpBLbIPU5UR1/uploaded-1774840074319-01bmzuhv.jpg",          imageAlt: "Shop exterior"},
       ]}
     />
     <div className="flex justify-center mt-6">
