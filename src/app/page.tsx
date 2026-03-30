@@ -52,9 +52,7 @@ export default function LandingPage() {
       description="Professional barber services for the modern man. Experience the perfect blend of tradition and trend at USA Barber Shop."
       buttons={[
         { 
-          text: "Call Now +1 818-619-4820", 
-          href: "tel:+18186194820", 
-          onClick: () => window.location.href = 'tel:+18186194820'
+          text: "Call Now +1 818-619-4820"
         }
       ]}
       carouselItems={[
@@ -147,7 +145,7 @@ export default function LandingPage() {
       text="Visit us at 20048 Saticoy St, Winnetka, CA 91306. Open daily from 8:00 AM. Walk-ins welcome!"
       buttons={[
         {
-          text: "Call +1 818-619-4820",          href: "tel:+18186194820"},
+          text: "Call +1 818-619-4820"},
       ]}
     />
   </div>
@@ -160,7 +158,7 @@ export default function LandingPage() {
       text="Ready for your next cut?"
       buttons={[
         {
-          text: "Call Now",          href: "tel:+18186194820"},
+          text: "Call Now"},
       ]}
     />
   </div>
