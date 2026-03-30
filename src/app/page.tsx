@@ -111,7 +111,7 @@ export default function LandingPage() {
         {
           value: "10+",          title: "Years Combined"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/man-woman-with-apron-working-coffee-shop_23-2148366637.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Be8pdFVvjx70bxtpBLbIPU5UR1/uploaded-1774839905682-pbfpgxc4.jpg"
       imageAlt="Barber team at work"
       mediaAnimation="blur-reveal"
       metricsAnimation="slide-up"
