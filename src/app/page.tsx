@@ -51,10 +51,11 @@ export default function LandingPage() {
       title="Fresh Cuts. Clean Style. Walk In Today."
       description="Professional barber services for the modern man. Experience the perfect blend of tradition and trend at USA Barber Shop."
       buttons={[
-        {
-          text: "Call Now",          href: "tel:+18186194820"},
-        {
-          text: "Get Directions",          href: "https://maps.app.goo.gl/..."},
+        { 
+          text: "Call Now +1 818-619-4820", 
+          href: "tel:+18186194820", 
+          onClick: () => window.location.href = 'tel:+18186194820'
+        }
       ]}
       carouselItems={[
         {
@@ -71,6 +72,11 @@ export default function LandingPage() {
           id: "6",          imageSrc: "http://img.b2bpic.net/free-photo/lovely-girl-with-curly-hair-waving-walking-down-street-looking-around-with-smile_197531-4649.jpg",          imageAlt: "Shop exterior"},
       ]}
     />
+    <div className="flex justify-center mt-4">
+      <a href="tel:+18186194820" className="text-2xl font-bold underline cursor-pointer">
+        +1 818-619-4820
+      </a>
+    </div>
   </div>
 
   <div id="services" data-section="services">
